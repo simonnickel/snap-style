@@ -13,7 +13,7 @@ let package = Package(
 			targets: ["SnapStyle", "SnapStyleViews", "SnapStyleView", "SnapStyleDefinitions", "SnapStyleComponents", "SnapStyleBase", "SnapStyleDebug"],
 		),
 		// Examples target, not intended for consumers. Used by the demo app and previews.
-		// TODO-1: Demo-only library product.
+		// TODO-demo-library-product: Demo-only library product.
 		.library(
 			name: "SnapStyleExamples",
 			targets: ["SnapStyleExamples"],

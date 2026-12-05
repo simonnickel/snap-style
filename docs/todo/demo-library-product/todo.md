@@ -1,8 +1,4 @@
-# TODO
-
-Outstanding work on the package.
-
-## TODO-1: Demo-only library product
+# Demo-Only Library Product
 
 `SnapStyleExamples` is a public library product, although it only exists so the demo app can access example views. Every product is visible to consumers.
 
