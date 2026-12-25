@@ -50,3 +50,5 @@ Seven types in two groups:
 ## Testing
 
 Tests use helper key paths defined in `TestHelpers.swift` (e.g., `\.testNumber`, `\.testSurface`).
+
+Run them with `swift test`, or for iOS with `xcodebuild test -scheme snap-style-Package -destination 'platform=iOS Simulator,name=<simulator>'`. The scheme `SnapStyle` has no tests.
