@@ -95,7 +95,7 @@ Resolved attribute values are cached per (key path, context) pair, so a definiti
 
 ## Setup
 
-Add it as a package dependency to an Xcode project:
+Add it as a package dependency with the branch `main`, since there is no current release. In an Xcode project:
 ```swift
 https://github.com/simonnickel/snap-style
 ```
@@ -103,7 +103,7 @@ Or to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/simonnickel/snap-style.git", from: "0.1.0")
+    .package(url: "https://github.com/simonnickel/snap-style.git", branch: "main")
 ]
 ```
 
