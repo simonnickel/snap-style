@@ -162,7 +162,7 @@
 			mainGroup = 5A29F0612CFB1FC000942934;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				5A29F0972CFB229900942934 /* XCLocalSwiftPackageReference "../../snap-style" */,
+				5A29F0972CFB229900942934 /* XCLocalSwiftPackageReference ".." */,
 				5A2959DE2DC5155D002E1EEB /* XCRemoteSwiftPackageReference "snap-core" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -418,9 +418,9 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		5A29F0972CFB229900942934 /* XCLocalSwiftPackageReference "../../snap-style" */ = {
+		5A29F0972CFB229900942934 /* XCLocalSwiftPackageReference ".." */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = "../../snap-style";
+			relativePath = ..;
 		};
 /* End XCLocalSwiftPackageReference section */
 
@@ -447,7 +447,7 @@
 		};
 		5AF911242F6C425A0087A3CA /* SnapStyleExamples */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 5A29F0972CFB229900942934 /* XCLocalSwiftPackageReference "../../snap-style" */;
+			package = 5A29F0972CFB229900942934 /* XCLocalSwiftPackageReference ".." */;
 			productName = SnapStyleExamples;
 		};
 /* End XCSwiftPackageProductDependency section */
