@@ -20,16 +20,6 @@
 		5A45FF052E743DA70054D1E4 /* SnapStyleDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapStyleDemoApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		5A45FF652E743DD60054D1E4 /* Exceptions for "Project" folder in "SnapStyleDemo" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Assets.xcassets,
-			);
-			target = 5A29F0692CFB1FC000942934 /* SnapStyleDemo */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		5A45FF3C2E743DAC0054D1E4 /* Screens */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -48,10 +38,12 @@
 		};
 		5A45FF632E743DD60054D1E4 /* Project */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				5A45FF652E743DD60054D1E4 /* Exceptions for "Project" folder in "SnapStyleDemo" target */,
-			);
 			path = Project;
+			sourceTree = "<group>";
+		};
+		5A45FF652E743DD60054D1E4 /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -96,6 +88,7 @@
 				5A45FF3C2E743DAC0054D1E4 /* Screens */,
 				5A45FF532E743DAC0054D1E4 /* Views */,
 				5A45FF632E743DD60054D1E4 /* Project */,
+				5A45FF652E743DD60054D1E4 /* Resources */,
 			);
 			path = SnapStyleDemo;
 			sourceTree = "<group>";
@@ -126,6 +119,7 @@
 				5A45FF3C2E743DAC0054D1E4 /* Screens */,
 				5A45FF532E743DAC0054D1E4 /* Views */,
 				5A45FF5B2E743DAC0054D1E4 /* App */,
+				5A45FF652E743DD60054D1E4 /* Resources */,
 			);
 			name = SnapStyleDemo;
 			packageProductDependencies = (
